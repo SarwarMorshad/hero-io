@@ -1,4 +1,5 @@
 import React from "react";
+import { Link } from "react-router";
 
 const ErrorPage = () => {
   return (
@@ -20,12 +21,12 @@ const ErrorPage = () => {
               <div className="mt-[-50px]">
                 <h3 className="text-2xl font-semibold mb-4 text-gray-800">Look like you're lost</h3>
                 <p className="mb-6 text-gray-600">The page you are looking for is not available!</p>
-                <a
-                  href="#"
+                <Link
+                  to="/apps"
                   className="inline-block bg-green-600 text-white px-6 py-2 rounded-lg hover:bg-green-700 transition-colors"
                 >
                   Go to Home
-                </a>
+                </Link>
               </div>
             </div>
           </div>

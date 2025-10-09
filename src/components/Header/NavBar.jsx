@@ -2,6 +2,7 @@ import React from "react";
 import "../../index.css";
 import { Link, NavLink } from "react-router";
 import { FaGithub } from "react-icons/fa";
+import logo from "../../assets/logo.png";
 
 const NavBar = () => {
   const links = (
@@ -56,7 +57,7 @@ const NavBar = () => {
           </ul>
         </div>
         <div className="flex items-center gap-4">
-          <img src="./src/assets/logo.png" alt="" className="w-12 h-12" />
+          <img src={logo} alt="" className="w-12 h-12" />
           <Link to="/" className="text-3xl font-bold text-purple-500">
             HERO.IO
           </Link>

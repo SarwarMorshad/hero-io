@@ -1,6 +1,6 @@
 import React, { useState, useEffect } from "react";
 import App from "../../components/App/App";
-import { FaSearch } from "react-icons/fa";
+import { FaSearch, FaTimes } from "react-icons/fa";
 import AppNotFound from "../appNotFound/appNotFound";
 import Loader from "../../components/Loader/Loader";
 
@@ -9,7 +9,7 @@ const AllApps = () => {
   const [filteredApps, setFilteredApps] = useState([]);
   const [searchQuery, setSearchQuery] = useState("");
   const [loading, setLoading] = useState(true);
-  const [searching, setSearching] = useState(false); // ADD THIS LINE
+  const [searching, setSearching] = useState(false);
 
   useEffect(() => {
     const fetchData = async () => {
@@ -28,7 +28,7 @@ const AllApps = () => {
     fetchData();
   }, []);
 
-  // Handle search - UPDATE THIS ENTIRE SECTION
+  // Handle search
   useEffect(() => {
     setSearching(true);
     const timer = setTimeout(() => {
@@ -45,6 +45,10 @@ const AllApps = () => {
 
     return () => clearTimeout(timer);
   }, [searchQuery, appsData]);
+
+  const handleClearSearch = () => {
+    setSearchQuery("");
+  };
 
   if (loading) {
     return (
@@ -77,12 +81,20 @@ const AllApps = () => {
             placeholder="Search Apps"
             value={searchQuery}
             onChange={(e) => setSearchQuery(e.target.value)}
-            className="w-full pl-12 pr-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-purple-500 focus:border-transparent"
+            className="w-full pl-12 pr-12 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-purple-500 focus:border-transparent"
           />
+          {searchQuery && (
+            <button
+              onClick={handleClearSearch}
+              className="absolute right-4 top-1/2 transform -translate-y-1/2 text-gray-400 hover:text-gray-600"
+            >
+              <FaTimes />
+            </button>
+          )}
         </div>
       </div>
 
-      {/* Apps Grid or Not Found - UPDATE THIS SECTION */}
+      {/* Apps Grid or Not Found */}
       {searching ? (
         <div className="flex justify-center items-center py-32">
           <Loader />
@@ -94,7 +106,7 @@ const AllApps = () => {
           ))}
         </div>
       ) : (
-        <AppNotFound></AppNotFound>
+        <AppNotFound onClearSearch={handleClearSearch} />
       )}
     </div>
   );

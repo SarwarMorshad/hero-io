@@ -1,14 +1,7 @@
 import React from "react";
-import { useNavigate } from "react-router";
 import appErrorImage from "../../assets/App-Error.png";
 
-const AppNotFound = () => {
-  const navigate = useNavigate();
-
-  const handleGoBack = () => {
-    navigate("/apps");
-  };
-
+const AppNotFound = ({ onClearSearch }) => {
   return (
     <div className="flex flex-col items-center justify-center py-16 px-4">
       {/* Error Image */}
@@ -26,8 +19,8 @@ const AppNotFound = () => {
 
       {/* Go Back Button */}
       <button
-        onClick={handleGoBack}
-        className="px-8 py-3 rounded-lg font-semibold text-white transition-all"
+        onClick={onClearSearch}
+        className="px-8 py-3 rounded-lg font-semibold text-white transition-all cursor-pointer hover:opacity-90"
         style={{
           background: "linear-gradient(125.07deg, rgba(99, 46, 227, 1), rgba(159, 98, 242, 1) 100%)",
         }}
