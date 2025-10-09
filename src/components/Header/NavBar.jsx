@@ -23,7 +23,7 @@ const NavBar = () => {
         Apps
       </NavLink>
       <NavLink
-        to="/readList"
+        to="/installed"
         className={({ isActive }) =>
           `text-[18px] font-semibold mr-4 ${isActive ? "text-purple-600 border-b-2 border-purple-600" : ""}`
         }

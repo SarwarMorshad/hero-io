@@ -31,18 +31,27 @@ const Banner = () => {
 
         {/* Buttons */}
         <div className="flex justify-center gap-4 mb-16">
-          <button className="flex items-center gap-2 bg-white border-2 border-gray-300 px-6 py-3 rounded-lg hover:shadow-lg transition-shadow">
+          <a
+            href="https://play.google.com/store"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="flex items-center gap-2 bg-white border-2 border-gray-300 px-6 py-3 rounded-lg hover:shadow-lg transition-shadow"
+          >
             <FaGooglePlay className="text-2xl text-blue-600" />
             <div className="text-left">
               <p className="text-sm font-semibold">Google Play</p>
             </div>
-          </button>
-          <button className="flex items-center gap-2 bg-white border-2 border-gray-300 px-6 py-3 rounded-lg hover:shadow-lg transition-shadow">
+          </a>
+
+          <a
+            href="https://www.apple.com/app-store/"
+            className="flex items-center gap-2 bg-white border-2 border-gray-300 px-6 py-3 rounded-lg hover:shadow-lg transition-shadow"
+          >
             <FaApple className="text-2xl text-gray-900" />
             <div className="text-left">
               <p className="text-sm font-semibold">App Store</p>
             </div>
-          </button>
+          </a>
         </div>
 
         {/* Phone Mockup */}

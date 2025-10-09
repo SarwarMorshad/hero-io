@@ -17,7 +17,12 @@ const App = ({ app }) => {
 
   return (
     <Link to={`/apps/${id}`}>
-      <div className="bg-white rounded-2xl shadow-sm hover:shadow-md transition-shadow duration-300 overflow-hidden cursor-pointer p-4">
+      <div
+        className="bg-white rounded-2xl shadow-lg hover:shadow-xl
+                transform-gpu transition duration-300
+                hover:scale-[1.05] hover:-translate-y-0.8
+                overflow-hidden cursor-pointer p-4"
+      >
         {/* App Image */}
         <div className=" bg-gray-200 rounded-2xl flex items-center justify-center mb-4 p-6">
           <img src={image} alt={title} className="rounded-2xl object-contain" />
