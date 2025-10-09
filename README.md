@@ -4,7 +4,7 @@ A modern and responsive app store platform built with React that allows users to
 
 ## 🚀 Live Demo
 
-[View Live Site](#) <!-- Add your deployment link here -->
+[View Live Site](https://appstorebyshovon.netlify.app/) <!-- Add your deployment link here -->
 
 ## 📋 Description
 
