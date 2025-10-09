@@ -6,3 +6,15 @@
 .font-inter {
   font-family: "Inter", sans-serif;
 }
+
+:root {
+  color-scheme: light only;
+}
+
+html,
+body,
+nav,
+#root {
+  background-color: white !important;
+  color: black !important;
+}

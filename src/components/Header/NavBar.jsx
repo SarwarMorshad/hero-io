@@ -35,7 +35,7 @@ const NavBar = () => {
   );
 
   return (
-    <div className="font-inter navbar bg-base-100 shadow-sm mb-16">
+    <nav className="font-inter navbar bg-base-100 shadow-lg mb-16 sticky top-0 z-50 px-4 opacity-90">
       <div className="navbar-start">
         <div className="dropdown">
           <div tabIndex={0} role="button" className="btn btn-ghost lg:hidden">
@@ -80,7 +80,7 @@ const NavBar = () => {
           <span>Contribute</span>
         </a>
       </div>
-    </div>
+    </nav>
   );
 };
 
