@@ -86,11 +86,11 @@ const AppDetails = () => {
   }));
 
   return (
-    <div className="max-w-7xl mx-auto px-4 py-8">
+    <div className="container mx-auto px-4 py-8">
       <ToastContainer />
 
       {/* App Information Section */}
-      <div className="bg-white rounded-2xl shadow-md p-8 mb-8">
+      <div className="bg-white rounded-2xl p-8 mb-8">
         <div className="grid grid-cols-1 md:grid-cols-4 gap-8">
           {/* App Image */}
           <div className="flex justify-center items-start">
@@ -102,37 +102,39 @@ const AppDetails = () => {
           {/* App Details */}
           <div className="md:col-span-3">
             <h1 className="text-4xl font-bold text-gray-900 mb-3">{app.title}</h1>
-            <p className="text-purple-600 font-semibold mb-8">Developed by {app.companyName}</p>
+            <p className="text-gray-500  mb-8">
+              Developed by <span className="text-purple-600 font-semibold mb-8">{app.companyName}</span>
+            </p>
 
-            <hr className="mb-8 border-gray-200" />
+            <hr className="border-t-2  border-gray-200 my-4" />
 
             {/* Stats - Horizontal Layout */}
             <div className="grid grid-cols-3 gap-8 mb-8">
               {/* Downloads */}
               <div>
-                <div className="flex items-center gap-2 mb-2">
+                <div className="flex flex-col justify-start items-center gap-2 mb-2">
                   <FaDownload className="text-2xl text-green-500" />
                   <p className="text-sm text-gray-600">Downloads</p>
+                  <p className="text-4xl font-bold text-gray-900">{(app.downloads / 1000000).toFixed(0)}M</p>
                 </div>
-                <p className="text-4xl font-bold text-gray-900">{(app.downloads / 1000000).toFixed(0)}M</p>
               </div>
 
               {/* Average Rating */}
               <div>
-                <div className="flex items-center gap-2 mb-2">
+                <div className="flex flex-col justify-start items-center gap-2 mb-2">
                   <FaStar className="text-2xl text-orange-500" />
                   <p className="text-sm text-gray-600">Average Ratings</p>
+                  <p className="text-4xl font-bold text-gray-900">{app.ratingAvg}</p>
                 </div>
-                <p className="text-4xl font-bold text-gray-900">{app.ratingAvg}</p>
               </div>
 
               {/* Total Reviews */}
               <div>
-                <div className="flex items-center gap-2 mb-2">
+                <div className="flex flex-col justify-start items-center gap-2 mb-2">
                   <FaComment className="text-2xl text-purple-500" />
                   <p className="text-sm text-gray-600">Total Reviews</p>
+                  <p className="text-4xl font-bold text-gray-900">{(app.reviews / 1000).toFixed(0)}K</p>
                 </div>
-                <p className="text-4xl font-bold text-gray-900">{(app.reviews / 1000).toFixed(0)}K</p>
               </div>
             </div>
 
@@ -141,7 +143,7 @@ const AppDetails = () => {
               onClick={handleInstall}
               disabled={isInstalled}
               className={`px-8 py-3 rounded-lg font-semibold text-white text-lg transition-all ${
-                isInstalled ? "bg-gray-400 cursor-not-allowed" : "bg-green-500 hover:bg-green-600"
+                isInstalled ? "bg-gray-400 cursor-not-allowed" : "bg-[#00d390] hover:bg-green-600"
               }`}
             >
               {isInstalled ? `Installed (${app.size} MB)` : `Install Now (${app.size} MB)`}
@@ -149,27 +151,49 @@ const AppDetails = () => {
           </div>
         </div>
       </div>
-
+      <hr className="border-t-2  border-gray-200 my-4" />
       {/* Ratings Chart Section */}
-      <div className="bg-white rounded-2xl shadow-md p-8 mb-8">
+      <div className="bg-white rounded-2xl  p-8 mb-8">
         <h2 className="text-2xl font-bold text-gray-900 mb-6">Ratings</h2>
-        <ResponsiveContainer width="100%" height={300}>
+        <ResponsiveContainer width="100%" height={350}>
           <BarChart
-            data={chartData.reverse()}
+            data={[...chartData].reverse()}
             layout="vertical"
-            margin={{ top: 5, right: 30, left: 20, bottom: 5 }}
+            margin={{ top: 5, right: 30, left: 0, bottom: 5 }}
           >
-            <CartesianGrid strokeDasharray="3 3" horizontal={false} />
-            <XAxis type="number" domain={[0, 12000]} ticks={[0, 3000, 6000, 9000, 12000]} />
-            <YAxis type="category" dataKey="name" width={80} />
-            <Tooltip />
-            <Bar dataKey="count" fill="#fb923c" radius={[0, 8, 8, 0]} />
+            <CartesianGrid strokeDasharray="3 3" horizontal={false} stroke="#e5e7eb" />
+            <XAxis type="number" domain={[0, "dataMax"]} axisLine={false} tickLine={false} />
+            <XAxis
+              type="number"
+              domain={[0, 12000]}
+              ticks={[0, 3000, 6000, 9000, 12000]}
+              axisLine={false}
+              tickLine={false}
+              tick={{ fontSize: 14, fill: "#6b7280" }}
+            />
+            <YAxis
+              type="category"
+              dataKey="name"
+              width={70}
+              axisLine={false}
+              tickLine={false}
+              tick={{ fontSize: 14, fill: "#6b7280" }}
+            />
+            <Tooltip
+              cursor={{ fill: "rgba(99, 46, 227, 0.1)" }}
+              contentStyle={{
+                backgroundColor: "#fff",
+                border: "1px solid #e5e7eb",
+                borderRadius: "8px",
+              }}
+            />
+            <Bar dataKey="count" fill="#fb923c" radius={[0, 8, 8, 0]} barSize={25} />
           </BarChart>
         </ResponsiveContainer>
       </div>
-
+      <hr className="border-t-2  border-gray-200 my-4" />
       {/* Description Section */}
-      <div className="bg-white rounded-2xl shadow-md p-8">
+      <div className="bg-white rounded-2xl  p-8">
         <h2 className="text-2xl font-bold text-gray-900 mb-6">Description</h2>
         <p className="text-gray-700 leading-relaxed whitespace-pre-line">{app.description}</p>
       </div>

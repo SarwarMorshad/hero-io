@@ -45,6 +45,8 @@ const Banner = () => {
 
           <a
             href="https://www.apple.com/app-store/"
+            target="_blank"
+            rel="noopener noreferrer"
             className="flex items-center gap-2 bg-white border-2 border-gray-300 px-6 py-3 rounded-lg hover:shadow-lg transition-shadow"
           >
             <FaApple className="text-2xl text-gray-900" />
