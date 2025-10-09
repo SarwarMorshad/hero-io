@@ -53,7 +53,7 @@ const TrendingApps = () => {
       <div className="text-center">
         <button
           onClick={handleShowAll}
-          className="px-8 py-3 text-white font-semibold rounded-lg hover:opacity-90 transition-opacity"
+          className="px-8 py-3 text-white font-semibold rounded-lg hover:opacity-90  transition-opacity cursor-pointer"
           style={{
             background: "linear-gradient(125.07deg, rgba(99, 46, 227, 1), rgba(159, 98, 242, 1) 100%)",
           }}

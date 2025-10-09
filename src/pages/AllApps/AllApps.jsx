@@ -2,12 +2,14 @@ import React, { useState, useEffect } from "react";
 import App from "../../components/App/App";
 import { FaSearch } from "react-icons/fa";
 import AppNotFound from "../appNotFound/appNotFound";
+import Loader from "../../components/Loader/Loader";
 
 const AllApps = () => {
   const [appsData, setAppsData] = useState([]);
   const [filteredApps, setFilteredApps] = useState([]);
   const [searchQuery, setSearchQuery] = useState("");
   const [loading, setLoading] = useState(true);
+  const [searching, setSearching] = useState(false); // ADD THIS LINE
 
   useEffect(() => {
     const fetchData = async () => {
@@ -26,22 +28,34 @@ const AllApps = () => {
     fetchData();
   }, []);
 
-  // Handle search
+  // Handle search - UPDATE THIS ENTIRE SECTION
   useEffect(() => {
-    if (searchQuery.trim() === "") {
-      setFilteredApps(appsData);
-    } else {
-      const filtered = appsData.filter((app) => app.title.toLowerCase().includes(searchQuery.toLowerCase()));
-      setFilteredApps(filtered);
-    }
+    setSearching(true);
+    const timer = setTimeout(() => {
+      if (searchQuery.trim() === "") {
+        setFilteredApps(appsData);
+      } else {
+        const filtered = appsData.filter((app) =>
+          app.title.toLowerCase().includes(searchQuery.toLowerCase())
+        );
+        setFilteredApps(filtered);
+      }
+      setSearching(false);
+    }, 300);
+
+    return () => clearTimeout(timer);
   }, [searchQuery, appsData]);
 
   if (loading) {
-    return <div className="text-center py-16">Loading apps...</div>;
+    return (
+      <div className="flex justify-center items-center py-32">
+        <Loader />
+      </div>
+    );
   }
 
   return (
-    <div className="max-w-7xl mx-auto px-4 py-16">
+    <div className="container mx-auto px-4 py-16">
       {/* Heading */}
       <div className="text-center mb-12">
         <h2 className="text-4xl md:text-5xl font-bold text-gray-900 mb-4">Our All Applications</h2>
@@ -68,8 +82,12 @@ const AllApps = () => {
         </div>
       </div>
 
-      {/* Apps Grid or Not Found */}
-      {filteredApps.length > 0 ? (
+      {/* Apps Grid or Not Found - UPDATE THIS SECTION */}
+      {searching ? (
+        <div className="flex justify-center items-center py-32">
+          <Loader />
+        </div>
+      ) : filteredApps.length > 0 ? (
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
           {filteredApps.map((app) => (
             <App key={app.id} app={app} />
