@@ -29,12 +29,17 @@ const App = ({ app }) => {
         </div>
 
         {/* App Title */}
-        <h3 className="text-base font-semibold text-gray-900 mb-3 truncate">{title}</h3>
+        <h3 className="text-base font-semibold text-gray-900 mb-3 h-12 overflow-hidden">
+          <span className="line-clamp-2">{title}</span>
+        </h3>
 
         {/* Downloads and Rating */}
         <div className="flex items-center justify-between">
           {/* Downloads */}
-          <div className="flex items-center gap-1 text-green-500 bg-green-50 px-3 py-1 rounded-md">
+          <div
+            className="flex items-center gap-1 text-green-500 bg-green-50 px-3 
+          py-1 rounded-md"
+          >
             <FaDownload className="text-xs" />
             <span className="text-sm font-semibold">{formatDownloads(downloads)}</span>
           </div>

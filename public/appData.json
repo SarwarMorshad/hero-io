@@ -1,7 +1,7 @@
 [
   {
     "image": "https://i.ibb.co/Rkrv2qmC/chatme.png",
-    "title": "ChatMe",
+    "title": "Chatme : Chat, Videos & More",
     "companyName": "Connect Solutions",
     "id": 1,
     "description": "ChatMe is a privacy-first messenger that combines instant delivery with robust end-to-end encryption for both 1:1 and group conversations, so your messages stay secure even on public networks. HD voice calling adapts to your bandwidth in real time, reducing drops while preserving clarity. You can share full-resolution media, send large files, and record crisp voice notes that remain searchable thanks to on-device transcription. Granular controls let you choose per-chat disappearing timers, edit or delete messages after sending, and lock sensitive threads with biometrics. Organized chat folders, powerful global search, and pinned conversations keep your day tidy when work and personal life blend. Message reactions, polls, and in-thread replies make large group discussions manageable, while custom themes and chat wallpapers let you personalize your space. For travelers and multilingual teams, automatic inline translation helps everyone follow along without leaving the app.",
@@ -19,7 +19,7 @@
   },
   {
     "image": "https://i.ibb.co/k22JQZQc/explore.png",
-    "title": "Explore",
+    "title": "Explore : Real Trips, Smart Plans",
     "companyName": "Adventure Tech",
     "id": 2,
     "description": "Explore helps you uncover authentic places—street markets, indie cafés, local galleries—by learning from your preferences, budget, and travel style. Its recommendation engine blends editor curation with community data to surface spots that match your vibe, not just the tourist top-10. Day planner tools estimate travel times between stops and auto-optimize routes so you spend more time enjoying, less time commuting. Offline city packs include maps, transit lines, and key phrases, making it reliable in low-signal areas. Save lists for future trips, share itineraries with friends, and collaborate in real time to finalize plans together. Safety overlays highlight well-lit streets at night and show recent crowd levels for popular attractions. With passport-like trip journals and photo stamps, you’ll return home with a timeline you can relive and share anywhere.",
@@ -37,7 +37,7 @@
   },
   {
     "image": "https://i.ibb.co/zV0tQTxV/noted.png",
-    "title": "Noted",
+    "title": "Noted : Notes, Voice & OCR",
     "companyName": "Productivity Labs",
     "id": 3,
     "description": "Noted is your second brain for capturing thoughts the moment they strike—typed notes, sketches, voice memos, and web clippings all live in one place. Smart tags, nested notebooks, and auto-generated summaries turn scattered ideas into structured knowledge without manual effort. On-device speech-to-text converts voice notes into searchable transcripts, and OCR extracts text from photos, whiteboards, and handwriting. Cross-platform sync with offline mode means your notes are available even on long flights or spotty connections. Version history helps you roll back changes, while selective share links allow collaborators to comment without editing your originals. Templates for meetings, labs, and research accelerate your workflow, and a daily review surfaces dormant ideas worth revisiting. End-to-end encryption for private notebooks keeps sensitive material locked down.",
@@ -55,7 +55,7 @@
   },
   {
     "image": "https://i.ibb.co/V0RyC1PD/photos.png",
-    "title": "Photos",
+    "title": "Photos : Pro Edits, Smart Albums",
     "companyName": "Visual Media Inc",
     "id": 4,
     "description": "Photos brings order and polish to your growing library with AI albums that auto-group by people, places, events, and even objects. Pro-level editing tools include RAW support, selective adjustments, healing, curves, and batch edits that sync across an entire shoot. Smart search lets you type natural phrases like “sunset beach 2022” and instantly see matches. Private shared spaces allow families to build living albums without compressing files or losing metadata. Automatic device backup protects every memory with zero maintenance, and storage optimization keeps your phone responsive. Built-in prints and photo books make gifting frictionless, while map view recreates your travel timeline at a glance. Robust privacy controls let you hide sensitive items behind biometric authentication.",
@@ -73,7 +73,7 @@
   },
   {
     "image": "https://i.ibb.co/kPghpg4/streamly.png",
-    "title": "Streamly",
+    "title": "Streamly : Movies, Shows & Live",
     "companyName": "Entertainment Hub",
     "id": 5,
     "description": "Streamly delivers cinematic entertainment with adaptive streaming up to 4K HDR, dynamic range enhancements, and smart bandwidth tuning for smooth playback. Multiple profiles, kids modes, and viewing limits make it ideal for shared households. Personalized rows learn what you love across genres and surface deep cuts you’d otherwise miss. With offline downloads, you can queue entire seasons for flights or commutes and resume seamlessly on any device. Watch-together rooms synchronize playback and chat so long-distance friends feel like they’re on the same couch. Live channels and event premieres bring a theater-like experience home, complete with countdowns and post-show extras. Rich metadata, trailers, and behind-the-scenes clips help you explore new worlds without leaving the app.",
@@ -91,7 +91,7 @@
   },
   {
     "image": "https://i.ibb.co/svGCfrbp/tasks.png",
-    "title": "Tasks",
+    "title": "Tasks : Smart Task Management",
     "companyName": "Workflow Solutions",
     "id": 6,
     "description": "Tasks helps you tame busy days with quick-capture shortcuts, natural-language due dates, and smart priorities that highlight what truly matters. Subtasks, recurring schedules, and file attachments let you break big goals into manageable steps. Calendar integration provides a unified timeline, while focus mode reduces noise with an adjustable task queue. Shared projects include comments, mentions, and activity logs so teams can coordinate without status meetings. Automation rules—like auto-assigning new bugs or tagging incoming requests—eliminate repetitive admin. Powerful filters and saved views reveal bottlenecks across projects, and rich notifications keep progress moving without opening the app. Everything syncs across desktop and mobile with reliable offline support.",
@@ -109,7 +109,7 @@
   },
   {
     "image": "https://i.ibb.co/GQf9FRkX/wallet.png",
-    "title": "Wallet",
+    "title": "Wallet : Your Digital Wallet",
     "companyName": "FinTech Express",
     "id": 7,
     "description": "Wallet centralizes your cards, accounts, and subscriptions with biometric security and instant notifications for every transaction. Category insights and monthly reports reveal spending patterns, helping you set budgets and stick to them. Pay friends instantly with P2P transfers, split bills with itemized receipts, and export statements for taxes in a tap. Smart reminders catch upcoming renewals and suggest cheaper alternatives for recurring services. Travel mode reduces foreign transaction surprises by tracking real-time exchange rates and alerting you to unusual activity. Tap-to-pay and dynamic CVV support enhance safety for both in-store and online purchases. Data never leaves your device without consent, and sensitive fields can be masked on shared screens.",
@@ -127,7 +127,7 @@
   },
   {
     "image": "https://i.ibb.co/HQns05J/wave.png",
-    "title": "Wave",
+    "title": "Wave : Portable Music Studio",
     "companyName": "Audio Dynamics",
     "id": 8,
     "description": "Wave turns your phone into a portable studio with multi-track recording, MIDI keyboards, and a library of pro-grade effects. Non-destructive editing, automation lanes, and clip gain give surgical control over the mix. Real-time visualizers—waveform, spectrogram, and LUFS meters—help you master levels for streaming platforms. Collaboration rooms let bandmates comment on sections, propose changes, and upload stems without leaving the project. Sample packs and loop libraries spark creativity, while templates set you up for podcasts, voiceovers, or live sets in minutes. Cloud backups ensure you never lose a take, and one-tap exports produce versions for social, streaming, and archival. External mic and interface support means you can scale from sketching ideas to delivering professional releases.",
@@ -145,7 +145,7 @@
   },
   {
     "image": "https://i.ibb.co/ZzvYrKQk/weatherly.png",
-    "title": "Weatherly",
+    "title": "Weatherly : Forecasts & Radar",
     "companyName": "Climate Tech Corp",
     "id": 9,
     "description": "Weatherly focuses on the conditions where you stand, delivering hyperlocal forecasts with minute-by-minute precipitation, wind, and AQI data. Interactive radar maps show storm cells, lightning strikes, and projected paths so you can time outdoor plans perfectly. Custom alerting keeps you ahead of severe weather by notifying you of sudden temperature drops, heavy rainfall, or high UV. Specialized views highlight running conditions, allergy levels, and surf/ski indexes tailored to your hobbies. Travel forecasts let you check upcoming destinations and layovers in one glance, and widgets provide live tiles for your home screen. A clean design emphasizes clarity and legibility, even in bright sunlight. Offline caching ensures your last forecast remains accessible if you lose signal.",
@@ -163,7 +163,7 @@
   },
   {
     "image": "https://i.ibb.co/W4tktjbQ/social.png",
-    "title": "Social",
+    "title": "Social : Create, Go Live & Grow",
     "companyName": "Network Innovations",
     "id": 10,
     "description": "Social is a creator-friendly platform where you can share photos, short videos, and live moments with finely tuned privacy controls. Topic hubs help you discover niche communities, from indie film clubs to urban gardening, with feeds that prioritize relevance over noise. Live rooms support co-hosts, Q&A, tipping, and replay highlights to grow your audience sustainably. Built-in analytics track reach, watch time, and follower sources so you can iterate on content strategy. Comment moderation tools, keyword filters, and restricted DMs keep your space respectful. Collaborative posts and duets make it easy to remix trends without losing attribution. Cross-posting and scheduled publishing reduce the overhead of managing multiple channels.",
@@ -181,7 +181,7 @@
   },
   {
     "image": "https://i.ibb.co/q3vKvvsh/tunesly.png",
-    "title": "Tunesly",
+    "title": "Tunesly : Music & Podcasts",
     "companyName": "Music Stream Co",
     "id": 11,
     "description": "Tunesly streams a massive catalog in lossless quality with gapless playback and cross-device handoff. Moods, activities, and energy levels inform personalized mixes that evolve throughout your day. Collaborative playlists let friends contribute, vote, and add emoji reactions, making group listening feel seamless. Artist pages combine discographies with live dates, merch drops, and behind-the-scenes interviews. Smart downloads cache your favorites for offline listening automatically when you’re on Wi-Fi. A lightweight mini-player keeps controls close while you browse other apps. Parents will appreciate content filters and kid-safe stations curated by educators.",
@@ -199,7 +199,7 @@
   },
   {
     "image": "https://i.ibb.co/Rkrv2qmC/chatme.png",
-    "title": "ChatMe Pro",
+    "title": "Chatme Pro : HD Meetings & Team Chat",
     "companyName": "Secure Messaging Ltd",
     "id": 12,
     "description": "ChatMe Pro elevates communication with HD video, screen sharing, and large rooms for classes, town halls, or community groups. Scheduling tools queue messages and announcements across time zones, while message templates standardize team updates. Admin dashboards provide moderation queues, member roles, and audit logs to keep spaces safe. Encrypted cloud backups and device-level passcodes protect sensitive archives, even on shared devices. Custom themes, branded stickers, and automation hooks (webhooks and bots) allow deep customization. Presence indicators and smart statuses make coordination effortless during busy days. With SSO and access policies, organizations can roll out secure messaging at scale.",
@@ -217,7 +217,7 @@
   },
   {
     "image": "https://i.ibb.co/k22JQZQc/explore.png",
-    "title": "Explore Plus",
+    "title": "Explore Plus : 3D Maps, AR & Tours",
     "companyName": "Travel Guides Inc",
     "id": 13,
     "description": "Explore Plus adds offline 3D maps, AR wayfinding to orient you in complex cities, and curated 360° tours for landmark highlights. Build detailed itineraries with time windows, tickets, and transit legs, then export to calendars with reminders. Local expert notes reveal quiet viewpoints, better lunch hours, and safe neighborhoods after dark. Packing lists adapt to climate and activities, while budget tracking keeps trips on target. Group coordination features let companions vote on options and split bookings. Photo locations and check-ins auto-compile a shareable travel log at the end of each day. Emergency cards store key contacts, travel insurance info, and offline embassy details for peace of mind.",
@@ -235,7 +235,7 @@
   },
   {
     "image": "https://i.ibb.co/zV0tQTxV/noted.png",
-    "title": "Noted Pro",
+    "title": "Noted Pro : Research Notes & Collaboration",
     "companyName": "Smart Notes Corp",
     "id": 14,
     "description": "Noted Pro is built for research, teaching, and serious documentation. Handwriting recognition and OCR make scans of notebooks and PDFs fully searchable, while side-by-side view supports deep reading with annotations. Real-time collaboration lets teams co-edit, assign tasks within notes, and track decisions with timestamps. Lockable sections allow private working areas inside shared notebooks, and secure links permit read-only sharing with clients. Snippets, citation helpers, and cross-note backlinks connect ideas across projects to form a knowledge graph. Automation with calendar and email can generate meeting minutes and action items instantly. A robust template gallery accelerates repeatable workflows like labs, lessons, and experiments.",
@@ -253,7 +253,7 @@
   },
   {
     "image": "https://i.ibb.co/V0RyC1PD/photos.png",
-    "title": "Photos Gallery",
+    "title": "Photos Gallery : Backup, Edit & Share",
     "companyName": "Pixel Perfect Studios",
     "id": 15,
     "description": "Photos Gallery keeps your library safe with automatic, incremental backups and restores that preserve albums, edits, and captions. Face clustering and object detection make rediscovering moments effortless, while map view gives context to journeys. Batch actions—rename, rotate, metadata edit—save time on large imports. Share private links that respect original quality and optionally apply watermarks for client deliveries. Slideshow modes with music and motion bring events to life on TV or projectors. A built-in print store offers archival-grade prints and lay-flat books for special occasions. Granular privacy tools hide sensitive items and require biometric unlock to view.",
@@ -271,7 +271,7 @@
   },
   {
     "image": "https://i.ibb.co/kPghpg4/streamly.png",
-    "title": "Streamly Live",
+    "title": "Streamly Live : Go Live, Multistream & Earn",
     "companyName": "Broadcast Technologies",
     "id": 16,
     "description": "Streamly Live lets creators go live in seconds with scene switching, overlays, donation goals, and live polls to keep audiences engaged. Multistream to several platforms at once and monitor chat from all of them in a unified panel. Guest mode brings in remote co-hosts with echo cancellation and automatic layout switching. After the broadcast, instant VODs, highlight clipping, and captions help you reach people who missed the event. Detailed analytics reveal peak concurrency, retention curves, and revenue breakdowns. Sponsor slots, ad cue points, and merch integrations open multiple paths to monetize your craft. Hardware encoder and RTMP support accommodate professional setups.",
@@ -289,7 +289,7 @@
   },
   {
     "image": "https://i.ibb.co/svGCfrbp/tasks.png",
-    "title": "Tasks Manager Pro",
+    "title": "Tasks Manager Pro : Projects, Time & Reports",
     "companyName": "Agile Solutions",
     "id": 17,
     "description": "Tasks Manager Pro scales project management with Kanban, Gantt, and workload views to balance capacity across teams. Built-in time tracking and billable rates produce accurate invoices without spreadsheets. Automation connects your stack—when a pull request merges, the related task closes and stakeholders are notified. Integrations with Slack, Drive, and Calendar reduce context switching and keep conversations tied to work. Portfolio dashboards show cross-project health, risks, and dependencies at a glance. Role-based permissions and audit trails meet compliance needs in regulated industries. SSO, SCIM provisioning, and data residency options satisfy enterprise requirements.",
@@ -307,7 +307,7 @@
   },
   {
     "image": "https://i.ibb.co/GQf9FRkX/wallet.png",
-    "title": "Wallet Plus",
+    "title": "Wallet Plus : Crypto, DeFi & Pay",
     "companyName": "Digital Finance Group",
     "id": 18,
     "description": "Wallet Plus is a secure multi-currency crypto wallet with hardware-grade encryption, seed recovery, and passphrase support. Portfolio views track performance over time and estimate taxes with realized/unrealized gains. Staking dashboards show APY, lock-ups, and rewards, while alerts notify you of price moves and liquidations. Built-in on-ramps let you buy with cards or bank transfer, and QR payments streamline checkout. Gas-fee optimization finds the best route across networks to save costs. DeFi integrations expose swaps and liquidity pools with transparent risk indicators. Cold storage compatibility lets you manage long-term holdings safely.",
@@ -325,7 +325,7 @@
   },
   {
     "image": "https://i.ibb.co/HQns05J/wave.png",
-    "title": "Wave Studio",
+    "title": "Wave Studio : Record, Edit & Publish",
     "companyName": "Sound Engineering Co",
     "id": 19,
     "description": "Wave Studio is an end-to-end production suite for musicians and podcasters with AI noise removal, intelligent mastering, and clip automation for polished results. Project sharing preserves track structure and effect chains so collaborators can pick up where you left off. Sidechain compression, bus routing, and mid/side EQ unlock modern mixing techniques without heavy CPU use. A library of royalty-free loops and one-shots speeds up sketching ideas. Publish directly to major streaming platforms with normalized loudness targets and embedded artwork. For long-form content, markers and script import keep editing organized and fast. Cloud rendering frees your device while heavy exports run server-side.",
@@ -343,7 +343,7 @@
   },
   {
     "image": "https://i.ibb.co/ZzvYrKQk/weatherly.png",
-    "title": "Weatherly Pro",
+    "title": "Weatherly Pro : Pro Forecasts & Alerts",
     "companyName": "Weather Insights Inc",
     "id": 20,
     "description": "Weatherly Pro adds professional-grade tools: storm tracking with futurecast cones, lightning proximity alerts, and detailed precipitation type nowcasts. A 10-day planner overlays events from your calendar to help you choose the best time for hikes, shoots, or road trips. Specialized dashboards cover aviation METARs/TAFs, marine conditions, pollen levels, and sunrise/sunset charts. Home-screen widgets come in multiple sizes, with radar snapshots and hourly temperature deltas. The design emphasizes contrast and readability for quick glances outdoors. Rich accessibility features include voice summaries and color-blind friendly palettes. Data sources are blended for accuracy and validated against local observations where available.",

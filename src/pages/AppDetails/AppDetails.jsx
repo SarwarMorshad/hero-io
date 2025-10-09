@@ -106,7 +106,7 @@ const AppDetails = () => {
               Developed by <span className="text-purple-600 font-semibold mb-8">{app.companyName}</span>
             </p>
 
-            <hr className="border-t-2  border-gray-200 my-4" />
+            <hr className="border-t-2  border-purple-300 my-4" />
 
             {/* Stats - Horizontal Layout */}
             <div className="grid grid-cols-3 gap-8 mb-8">
@@ -143,7 +143,9 @@ const AppDetails = () => {
               onClick={handleInstall}
               disabled={isInstalled}
               className={`px-8 py-3 rounded-lg font-semibold text-white text-lg transition-all ${
-                isInstalled ? "bg-gray-400 cursor-not-allowed" : "bg-[#00d390] hover:bg-green-600"
+                isInstalled
+                  ? "bg-gray-400 cursor-not-allowed"
+                  : "bg-[#00d390] hover:opacity-90  transition-opacity cursor-pointer"
               }`}
             >
               {isInstalled ? `Installed (${app.size} MB)` : `Install Now (${app.size} MB)`}
